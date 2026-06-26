@@ -1,0 +1,376 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-outfit: 'Outfit', sans-serif;
+    --font-inter: 'Inter', sans-serif;
+
+    /* Default Indigo theme values */
+    --bg-main: #020104;
+    --bg-card: rgba(4, 3, 8, 0.75);
+    --bg-card-hover: rgba(9, 6, 17, 0.85);
+    --border-neon: rgba(139, 92, 246, 0.25);
+    --border-neon-hover: rgba(6, 182, 212, 0.5);
+    --text-neon-violet: #a78bfa;
+    --text-neon-cyan: #22d3ee;
+    --text-neon-amber: #fbbf24;
+    --text-neon-rose: #fb7185;
+  }
+
+  :root.theme-indigo {
+    --bg-main: #020104;
+    --bg-card: rgba(4, 3, 8, 0.75);
+    --bg-card-hover: rgba(9, 6, 17, 0.85);
+    --border-neon: rgba(139, 92, 246, 0.25);
+    --border-neon-hover: rgba(6, 182, 212, 0.5);
+    --text-neon-violet: #a78bfa;
+    --text-neon-cyan: #22d3ee;
+    --text-neon-amber: #fbbf24;
+    --text-neon-rose: #fb7185;
+  }
+
+  :root.theme-matrix {
+    --bg-main: #010401;
+    --bg-card: rgba(1, 6, 1, 0.8);
+    --bg-card-hover: rgba(3, 12, 3, 0.9);
+    --border-neon: rgba(16, 185, 129, 0.25);
+    --border-neon-hover: rgba(52, 211, 153, 0.5);
+    --text-neon-violet: #34d399;
+    --text-neon-cyan: #10b981;
+    --text-neon-amber: #f59e0b;
+    --text-neon-rose: #ef4444;
+  }
+
+  :root.theme-synth {
+    --bg-main: #06010a;
+    --bg-card: rgba(10, 2, 18, 0.8);
+    --bg-card-hover: rgba(20, 4, 32, 0.9);
+    --border-neon: rgba(236, 72, 153, 0.25);
+    --border-neon-hover: rgba(168, 85, 247, 0.5);
+    --text-neon-violet: #f472b6;
+    --text-neon-cyan: #a855f7;
+    --text-neon-amber: #fbbf24;
+    --text-neon-rose: #f43f5e;
+  }
+}
+
+body {
+  background-color: var(--bg-main);
+  color: #f3f4f6;
+  font-family: var(--font-inter);
+  overflow-x: hidden;
+  position: relative;
+}
+
+/* Background Cyber Grid */
+body::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(139, 92, 246, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(139, 92, 246, 0.03) 1px, transparent 1px);
+  background-size: 30px 30px;
+  pointer-events: none;
+  z-index: -2;
+}
+
+/* Sci-fi Background Glowing Orbs */
+body::after {
+  content: "";
+  position: absolute;
+  top: -10%;
+  left: 30%;
+  width: 45vw;
+  height: 45vw;
+  background: radial-gradient(circle, rgba(139, 92, 246, 0.07) 0%, rgba(6, 182, 212, 0.02) 60%, transparent 100%);
+  filter: blur(80px);
+  pointer-events: none;
+  z-index: -1;
+}
+
+/* CRT Scanline Effect Overlay */
+.scanlines {
+  position: fixed;
+  inset: 0;
+  background: linear-gradient(rgba(18, 16, 16, 0) 50%,
+      rgba(0, 0, 0, 0.25) 50%);
+  background-size: 100% 4px;
+  z-index: 999;
+  pointer-events: none;
+  opacity: 0.15;
+}
+
+/* Custom Cyber Scrollbar */
+::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+
+::-webkit-scrollbar-track {
+  background: #020104;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-neon);
+  border-radius: 2px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-neon-cyan);
+  box-shadow: 0 0 8px var(--text-neon-cyan);
+}
+
+/* Holographic Sci-Fi HUD Cards */
+/* Holographic Sci-Fi HUD Cards */
+.hud-card {
+  background: var(--bg-card);
+  backdrop-filter: blur(25px);
+  -webkit-backdrop-filter: blur(25px);
+  border: 1px solid var(--border-neon);
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.8), inset 0 0 12px rgba(139, 92, 246, 0.05);
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  position: relative;
+  overflow: hidden;
+}
+
+.hud-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--text-neon-violet), var(--text-neon-cyan), transparent);
+  opacity: 0.5;
+  transform: translateX(-100%);
+  transition: transform 0.6s ease;
+}
+
+.hud-card:hover::before {
+  transform: translateX(100%);
+}
+
+.hud-card:hover {
+  background: var(--bg-card-hover);
+  border-color: var(--border-neon-hover);
+  box-shadow: 0 0 25px rgba(6, 182, 212, 0.15), inset 0 0 15px rgba(6, 182, 212, 0.05);
+  transform: translateY(-2px);
+}
+
+/* Slanted Cyber-Console HUD Card */
+.slanted-hud-card {
+  background: var(--bg-card);
+  backdrop-filter: blur(30px);
+  -webkit-backdrop-filter: blur(30px);
+  border: 1px solid var(--border-neon);
+  border-radius: 12px 12px 0 12px;
+  clip-path: polygon(0 0, calc(100% - 16px) 0, 100% 16px, 100% 100%, 0 100%);
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.85), inset 0 0 16px rgba(139, 92, 246, 0.08);
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  position: relative;
+}
+
+.slanted-hud-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 22px;
+  height: 22px;
+  background: var(--border-neon);
+  clip-path: polygon(100% 0, 0 0, 100% 100%);
+  opacity: 0.8;
+  pointer-events: none;
+}
+
+.slanted-hud-card:hover {
+  background: var(--bg-card-hover);
+  border-color: var(--border-neon-hover);
+  box-shadow: 0 0 30px rgba(6, 182, 212, 0.2), inset 0 0 20px rgba(6, 182, 212, 0.08);
+  transform: translateY(-2px);
+}
+
+.slanted-hud-card-accent {
+  position: absolute;
+  top: 0;
+  left: 15px;
+  width: 40px;
+  height: 3px;
+  background: linear-gradient(90deg, var(--text-neon-cyan), transparent);
+}
+
+/* Digital Grid Pattern Background Overlay */
+.cyber-grid-overlay {
+  background-image:
+    radial-gradient(var(--border-neon) 0.5px, transparent 0.5px),
+    radial-gradient(var(--border-neon) 0.5px, transparent 0.5px);
+  background-size: 8px 8px;
+  background-position: 0 0, 4px 4px;
+  opacity: 0.15;
+}
+
+/* Custom Glowing Fonts */
+.font-cyber {
+  font-family: var(--font-outfit);
+  letter-spacing: 0.05em;
+}
+
+.text-glow-violet {
+  color: var(--text-neon-violet);
+  text-shadow: 0 0 8px rgba(167, 139, 250, 0.5);
+}
+
+.text-glow-cyan {
+  color: var(--text-neon-cyan);
+  text-shadow: 0 0 8px rgba(34, 211, 238, 0.5);
+}
+
+.text-glow-amber {
+  color: var(--text-neon-amber);
+  text-shadow: 0 0 8px rgba(251, 191, 36, 0.5);
+}
+
+.text-glow-rose {
+  color: var(--text-neon-rose);
+  text-shadow: 0 0 8px rgba(251, 113, 133, 0.5);
+}
+
+/* Cognitive AI Core breathing orb */
+.core-orb-container {
+  position: relative;
+  width: 90px;
+  height: 90px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.core-orb-bg {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 1px dashed rgba(139, 92, 246, 0.4);
+  animation: rotateDashed 20s infinite linear;
+}
+
+.core-orb {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: radial-gradient(circle, #22d3ee 0%, #8b5cf6 60%, #020104 100%);
+  box-shadow:
+    0 0 20px rgba(139, 92, 246, 0.6),
+    0 0 40px rgba(34, 211, 238, 0.4),
+    inset 0 0 10px rgba(255, 255, 255, 0.8);
+  animation: orbBreathe 3s infinite ease-in-out;
+  position: relative;
+  z-index: 10;
+  transition: all 0.3s ease;
+}
+
+.core-orb-container:hover .core-orb {
+  transform: scale(1.1);
+  box-shadow:
+    0 0 30px rgba(139, 92, 246, 0.8),
+    0 0 60px rgba(34, 211, 238, 0.6);
+}
+
+@keyframes rotateDashed {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes orbBreathe {
+
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 0.85;
+  }
+
+  50% {
+    transform: scale(1.05);
+    opacity: 1;
+    filter: drop-shadow(0 0 15px rgba(34, 211, 238, 0.8));
+  }
+}
+
+/* Laser Scanning Line for holographic feel */
+@keyframes scanLaser {
+  0% {
+    top: 0%;
+  }
+
+  50% {
+    top: 100%;
+  }
+
+  100% {
+    top: 0%;
+  }
+}
+
+.scan-laser {
+  position: absolute;
+  left: 0;
+  width: 100%;
+  height: 1px;
+  background: rgba(34, 211, 238, 0.5);
+  box-shadow: 0 0 6px rgba(34, 211, 238, 0.8);
+  pointer-events: none;
+  animation: scanLaser 6s infinite linear;
+  z-index: 2;
+  opacity: 0.4;
+}
+
+/* Neon buttons */
+.btn-neon-violet {
+  border: 1px solid var(--text-neon-violet);
+  background: rgba(167, 139, 250, 0.05);
+  color: var(--text-neon-violet);
+  border-radius: 8px;
+  transition: all 0.2s ease;
+  text-shadow: 0 0 4px rgba(167, 139, 250, 0.3);
+}
+
+.btn-neon-violet:hover {
+  background: var(--text-neon-violet);
+  color: #020104;
+  box-shadow: 0 0 12px rgba(167, 139, 250, 0.6);
+}
+
+.btn-neon-cyan {
+  border: 1px solid var(--text-neon-cyan);
+  background: rgba(34, 211, 238, 0.05);
+  color: var(--text-neon-cyan);
+  border-radius: 8px;
+  transition: all 0.2s ease;
+  text-shadow: 0 0 4px rgba(34, 211, 238, 0.3);
+}
+
+.btn-neon-cyan:hover {
+  background: var(--text-neon-cyan);
+  color: #020104;
+  box-shadow: 0 0 12px rgba(34, 211, 238, 0.6);
+}
+
+/* Timetable styling */
+.timetable-slot {
+  border-left: 2px solid var(--text-neon-cyan);
+  background: rgba(34, 211, 238, 0.02);
+  transition: all 0.3s ease;
+}
+
+.timetable-slot:hover {
+  background: rgba(34, 211, 238, 0.05);
+  border-left-color: var(--text-neon-violet);
+  transform: translateX(2px);
+}

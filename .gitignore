@@ -1,0 +1,29 @@
+# Dependency directories
+**/node_modules/
+**/dist/
+**/build/
+**/out/
+
+# Next.js build output and caching
+**/.next/
+**/*.tsbuildinfo
+**/next-env.d.ts
+
+# Environment variables and secrets
+**/.env*
+**/*.pem
+**/calendar-tokens.json
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Editor/IDE configs
+.vscode/
+.idea/
+
+# Testing
+**/coverage/
+
+# Vercel
+.vercel/

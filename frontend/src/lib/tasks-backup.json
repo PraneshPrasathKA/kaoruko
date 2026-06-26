@@ -1,0 +1,110 @@
+[
+  {
+    "id": "3b138b99-82e0-43e1-b8f2-abe1b8acb76b",
+    "title": "Design core DB tables",
+    "description": "Write highly optimized indexed SQL models for events.",
+    "dueDate": "2026-06-01T11:30:00.000Z",
+    "completed": false,
+    "priority": "high",
+    "horizon": "day"
+  },
+  {
+    "id": "0ac5fe0f-6f3f-4b4c-9427-dc82f3e8bba6",
+    "title": "Design core DB tables",
+    "description": "Write highly optimized indexed SQL models for events.",
+    "dueDate": "2026-06-01T11:30:00.000Z",
+    "completed": false,
+    "priority": "high",
+    "horizon": "day"
+  },
+  {
+    "id": "95c8ce40-2621-4fc6-a348-8458817bd9b8",
+    "title": "Design core DB tables",
+    "description": "Write highly optimized indexed SQL models for events.",
+    "dueDate": "2026-06-01T11:30:00.000Z",
+    "completed": false,
+    "priority": "high",
+    "horizon": "day"
+  },
+  {
+    "id": "74f5699f-6a1a-4e29-8fc0-b5bbc4923e98",
+    "title": "Audit layout bounds on Mobile screens",
+    "description": "Perform chrome responsive analysis of Gantt segments.",
+    "dueDate": "2026-06-03T06:30:00.000Z",
+    "completed": true,
+    "priority": "low",
+    "horizon": "week"
+  },
+  {
+    "id": "a6f53771-f7f5-48d2-bd43-0c361c8dc5c5",
+    "title": "Audit layout bounds on Mobile screens",
+    "description": "Perform chrome responsive analysis of Gantt segments.",
+    "dueDate": "2026-06-03T06:30:00.000Z",
+    "completed": true,
+    "priority": "low",
+    "horizon": "week"
+  },
+  {
+    "id": "c84b6ae5-e387-4157-bee6-0517d279f585",
+    "title": "Audit layout bounds on Mobile screens",
+    "description": "Perform chrome responsive analysis of Gantt segments.",
+    "dueDate": "2026-06-03T06:30:00.000Z",
+    "completed": true,
+    "priority": "low",
+    "horizon": "week"
+  },
+  {
+    "id": "cbb066af-63f6-4233-875c-7d9362a70065",
+    "title": "Synchronize local schedules",
+    "description": "Align scheduler.ts types with local browser storage.",
+    "dueDate": "2026-05-31T18:29:00.000Z",
+    "completed": false,
+    "priority": "medium",
+    "horizon": "month"
+  },
+  {
+    "id": "e6d11a65-6d6d-4227-b33a-ebdc4c165239",
+    "title": "Synchronize local schedules",
+    "description": "Align scheduler.ts types with local browser storage.",
+    "dueDate": "2026-05-31T18:29:00.000Z",
+    "completed": false,
+    "priority": "medium",
+    "horizon": "month"
+  },
+  {
+    "id": "abc440b9-2cee-4de0-ad7f-5e877b82a48b",
+    "title": "Synchronize local schedules",
+    "description": "Align scheduler.ts types with local browser storage.",
+    "dueDate": "2026-05-31T18:29:00.000Z",
+    "completed": false,
+    "priority": "medium",
+    "horizon": "month"
+  },
+  {
+    "id": "48c2a252-ab2c-4532-a740-ffbbafbfcd7f",
+    "title": "Audit layout bounds on Mobile screens",
+    "description": "Perform chrome responsive analysis of Gantt segments.",
+    "dueDate": "2026-06-03T06:30:00.000Z",
+    "completed": true,
+    "priority": "low",
+    "horizon": "week"
+  },
+  {
+    "id": "386734be-adc9-4f28-844e-43a128e5b51a",
+    "title": "Synchronize local schedules",
+    "description": "Align scheduler.ts types with local browser storage.",
+    "dueDate": "2026-05-31T18:29:00.000Z",
+    "completed": false,
+    "priority": "medium",
+    "horizon": "month"
+  },
+  {
+    "id": "f44d6092-8d5b-4456-8db7-9467becb06a9",
+    "title": "Design core DB tables",
+    "description": "Write highly optimized indexed SQL models for events.",
+    "dueDate": "2026-06-03T11:30:00.000Z",
+    "completed": false,
+    "priority": "high",
+    "horizon": "day"
+  }
+]

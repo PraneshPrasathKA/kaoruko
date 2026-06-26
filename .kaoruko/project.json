@@ -1,0 +1,87 @@
+{
+  "id": "personal-agent",
+  "title": "personal agent",
+  "description": "Decoupled operational tracking configurations and intelligence console for Kaoruko, a private unified digital personal assistant.",
+  "local_edits": 48,
+  "git_commits": 12,
+  "build_percentage": 100,
+  "progress_percentage": 45,
+  "status": "Active",
+  "priority": "High",
+  "tags": [
+    "Next.js",
+    "Supabase",
+    "TypeScript",
+    "Ollama",
+    "Chokidar",
+    "Express"
+  ],
+  "current_focus": "Scaffold the local-agent background daemon and implement the Chokidar Workspace File Watcher.",
+  "deadline": "2026-09-30",
+  "start_date": "2026-06-01",
+  "goals": [
+    "Initialize project workspace metadata and tracking engines",
+    "Build the Next.js Operational Console Dashboard with real-time Supabase sync",
+    "Configure secure local credentials storage and premium SVG analytics charts",
+    "Implement bi-directional Google Calendar syncing API endpoints",
+    "Scaffold and build the Local Agent Background Daemon for files, process and URL telemetry",
+    "Integrate local Ollama Qwen 2.5 models with Supabase to automate chat and folder scaffolding",
+    "Develop dynamic technical skill mapping and AI emerging tech advisors",
+    "Implement Chrome Manifest v3 Extension tracking active URLs and YouTube play states",
+    "Design and write the adaptive availability timetable rescheduling solver"
+  ],
+  "milestones": [
+    {
+      "title": "Initialize .kaoruko Core Tracker",
+      "deadline": "2026-06-01",
+      "completed": true
+    },
+    {
+      "title": "Complete Dashboard & Responsive Console Layout",
+      "deadline": "2026-06-01",
+      "completed": true
+    },
+    {
+      "title": "Establish SUPABASE Real-time Sync & Secure Vault",
+      "deadline": "2026-06-01",
+      "completed": true
+    },
+    {
+      "title": "Complete Bi-directional Google Calendar Syncing API",
+      "deadline": "2026-06-02",
+      "completed": true
+    },
+    {
+      "title": "Scaffold Local Agent Daemon Core & Chokidar Watcher",
+      "deadline": "2026-07-15",
+      "completed": false
+    },
+    {
+      "title": "Implement Express Intake Server & Windows Focus Tracker",
+      "deadline": "2026-07-30",
+      "completed": false
+    },
+    {
+      "title": "Wire Supabase-to-Ollama Chat & Scaffolding Bridge",
+      "deadline": "2026-08-15",
+      "completed": false
+    },
+    {
+      "title": "Integrate Chrome Extension & Skill Map Advisor",
+      "deadline": "2026-08-30",
+      "completed": false
+    },
+    {
+      "title": "Build Adaptive Rescheduling Timetable Solver",
+      "deadline": "2026-09-15",
+      "completed": false
+    },
+    {
+      "title": "Implement Gmail Watcher & Samsung Phone Sync",
+      "deadline": "2026-09-30",
+      "completed": false
+    }
+  ],
+  "category": "AI Productivity Platform",
+  "owner": "Operator (Local Dev)"
+}
